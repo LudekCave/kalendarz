@@ -11,9 +11,9 @@
   if (!/\.github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) return;
   var h = document.head, add = function(tag, at){ var e = document.createElement(tag); for (var k in at) e.setAttribute(k, at[k]); h.appendChild(e); };
   add('link', {rel:'manifest', href:'manifest.webmanifest'});
-  add('link', {rel:'icon', href:'icons/favicon-32.png', sizes:'32x32', type:'image/png'});
-  add('link', {rel:'icon', href:'icons/favicon.svg', type:'image/svg+xml'});
-  add('link', {rel:'apple-touch-icon', href:'icons/apple-touch-icon.png'});
+  add('link', {rel:'icon', href:'favicon-32.png', sizes:'32x32', type:'image/png'});
+  add('link', {rel:'icon', href:'favicon.svg', type:'image/svg+xml'});
+  add('link', {rel:'apple-touch-icon', href:'apple-touch-icon.png'});
   add('meta', {name:'apple-mobile-web-app-capable', content:'yes'});
   add('meta', {name:'mobile-web-app-capable', content:'yes'});
   add('meta', {name:'apple-mobile-web-app-title', content:'Kalendarz'});

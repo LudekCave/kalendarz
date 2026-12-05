@@ -1,6 +1,6 @@
 /* Kalendarz PC: service worker. Aplikacja otwiera się bez internetu; dane i tak trzyma localStorage z kolejką zmian. */
-const V = 'pc-2026-12-05b';
-const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icons/favicon.svg', 'icons/favicon-32.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+const V = 'pc-2026-12-05c';
+const CORE = ['./', 'index.html', 'manifest.webmanifest', 'favicon.svg', 'favicon-32.png', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 const CDN = /^https:\/\/(fonts\.googleapis\.com|fonts\.gstatic\.com|cdnjs\.cloudflare\.com)\//;
 
 self.addEventListener('install', e => {
