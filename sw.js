@@ -1,5 +1,5 @@
 /* Kalendarz PC: service worker. Aplikacja otwiera się bez internetu; dane i tak trzyma localStorage z kolejką zmian. */
-const V = 'pc-2026-12-05c';
+const V = 'pc-2026-12-06a';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'favicon.svg', 'favicon-32.png', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 const CDN = /^https:\/\/(fonts\.googleapis\.com|fonts\.gstatic\.com|cdnjs\.cloudflare\.com)\//;
 
